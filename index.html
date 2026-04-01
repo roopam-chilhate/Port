@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Roopam Chilhate — Data Analyst</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="./assets/css/style.css" />
+</head>
+
+<body>
+
+    <div class="noise"></div>
+
+    <div class="cursor" id="cursor"></div>
+    <div class="cursor-trail" id="cursorTrail"></div>
+
+    <nav class="navbar" id="navbar">
+        <a href="#hero" class="nav-logo">RC</a>
+        <ul class="nav-links">
+            <li><a href="#about" data-text="About">About</a></li>
+            <li><a href="#skills" data-text="Skills">Skills</a></li>
+            <li><a href="#experience" data-text="Experience">Experience</a></li>
+            <li><a href="#projects" data-text="Projects">Projects</a></li>
+            <li><a href="#contact" data-text="Contact">Contact</a></li>
+        </ul>
+        <button class="hamburger" id="hamburger">
+            <span></span><span></span>
+        </button>
+    </nav>
+
+    <div class="mobile-menu" id="mobileMenu">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </div>
+
+    <section class="hero" id="hero">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="orb orb-3"></div>
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+
+        <div class="hero-content">
+            <div class="hero-tag">
+                <span class="hero-tag-dot"></span>
+                Available for opportunities
+            </div>
+            <div class="hero-name-wrap">
+                <h1 class="hero-name">
+                    <span class="hero-first" data-scroll="0.3">Roopam</span>
+                    <span class="hero-last" data-scroll="0.6">Chilhate</span>
+                </h1>
+                <div class="hero-role-wrap">
+                    <div class="hero-role-ticker">
+                        <span>Business Analyst</span>
+                        <span>Data-Driven Decision Maker</span>
+                        <span>Requirement Gathering Expert</span>
+                        <span>Process Optimization Specialist</span>
+                    </div>
+                </div>
+            </div>
+            <p class="hero-desc">
+                1.8+ years turning data into business decisions.<br>
+                Skilled in analysis, reporting, and bridging business with technology.
+            </p>
+            <div class="hero-cta">
+                <a href="#projects" class="cta-main">See My Work</a>
+                <a href="#contact" class="cta-sub">
+                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                        <circle cx="8" cy="8" r="7" stroke="currentColor" stroke-width="1.2" />
+                        <path d="M5 8h6M9 6l2 2-2 2" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"
+                            stroke-linejoin="round" />
+                    </svg>
+                    Get in Touch
+                </a>
+            </div>
+        </div>
+
+        <div class="hero-art">
+            <div class="art-frame">
+                <div class="art-label">KEY METRICS</div>
+                <div class="art-metrics">
+                    <div class="art-metric">
+                        <div class="art-metric-bar">
+                            <div class="art-metric-fill" style="--fill: 92%"></div>
+                        </div>
+                        <span class="art-metric-name">SQL</span>
+                        <span class="art-metric-val">92%</span>
+                    </div>
+                    <div class="art-metric">
+                        <div class="art-metric-bar">
+                            <div class="art-metric-fill" style="--fill: 85%"></div>
+                        </div>
+                        <span class="art-metric-name">Power BI</span>
+                        <span class="art-metric-val">85%</span>
+                    </div>
+                    <div class="art-metric">
+                        <div class="art-metric-bar">
+                            <div class="art-metric-fill" style="--fill: 88%"></div>
+                        </div>
+                        <span class="art-metric-name">Excel</span>
+                        <span class="art-metric-val">88%</span>
+                    </div>
+                    <div class="art-metric">
+                        <div class="art-metric-bar">
+                            <div class="art-metric-fill" style="--fill: 78%"></div>
+                        </div>
+                        <span class="art-metric-name">Data Analysis</span>
+                        <span class="art-metric-val">78%</span>
+                    </div>
+                    <div class="art-metric">
+                        <div class="art-metric-bar">
+                            <div class="art-metric-fill" style="--fill: 80%"></div>
+                        </div>
+                        <span class="art-metric-name">Agile / Scrum</span>
+                        <span class="art-metric-val">80%</span>
+                    </div>
+                </div>
+                <div class="art-divider"></div>
+                <div class="art-stats-row">
+                    <div class="art-stat">
+                        <span class="art-stat-n" data-target="1.8">0</span><span class="art-stat-suf">+</span>
+                        <small>Yrs Exp</small>
+                    </div>
+                    <div class="art-stat">
+                        <span class="art-stat-n" data-target="40">0</span><span class="art-stat-suf">%</span>
+                        <small>Reporting<br>Time Saved</small>
+                    </div>
+                    <div class="art-stat">
+                        <span class="art-stat-n" data-target="5">0</span><span class="art-stat-suf">+</span>
+                        <small>Hrs Saved<br>/Week</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="scroll-indicator">
+            <div class="scroll-wheel"></div>
+            <span>Scroll</span>
+        </div>
+    </section>
+
+    <section class="section about-section" id="about">
+        <div class="about-inner">
+            <div class="about-left">
+                <div class="section-eyebrow">01 — About</div>
+                <h2 class="section-heading">A bit about<br><em>who I am</em></h2>
+                <div class="about-portrait">
+                    <div class="portrait-shape">
+                        <div class="portrait-initials">RC</div>
+                        <div class="portrait-ring r1"></div>
+                        <div class="portrait-ring r2"></div>
+                        <div class="portrait-ring r3"></div>
+                    </div>
+                </div>
+            </div>
+            <div class="about-right">
+                <p class="about-lead">
+                    I’m a Junior Business Analyst with hands-on experience in understanding business needs, mapping
+                    processes, and turning data into practical solutions. I’ve worked across domains like Energy,
+                    Railways, E-commerce, and Generative AI, which has helped me adapt quickly and think from both
+                    business and user perspectives.
+                </p>
+                <p class="about-body">
+                    I’m comfortable working in Agile environments and collaborating closely with stakeholders to gather
+                    requirements and deliver meaningful outcomes. My work includes creating BRDs/FRDs, improving
+                    workflows, and contributing to AI-driven product ideas.
+                </p>
+                <p class="about-body">
+                    I have experience using tools like Jira, Confluence, Figma, Power BI, and SharePoint, and I focus on
+                    building solutions that are simple, efficient, and user-centric.
+                    I enjoy solving real problems, learning continuously, and contributing to projects where I can make
+                    a visible impact.
+                </p>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="section skills-section" id="skills">
+        <div class="skills-inner">
+            <div class="skills-header">
+                <div class="section-eyebrow">02 — Skills</div>
+                <h2 class="section-heading">Tools of<br><em>the trade</em></h2>
+            </div>
+            <div class="skills-canvas">
+
+                <div class="skill-block sb-medium" data-delay="100">
+                    <div class="sb-label">Business Analysis</div>
+                    <ul>
+                        <li><span>BRD / FRD Writing</span></li>
+                        <li><span>Requirement Gathering</span></li>
+                        <li><span>User Story Mapping</span></li>
+                        <li><span>Gap Analysis</span></li>
+                        <li><span>Stakeholder Mgmt</span></li>
+                        <li><span>Elicitation & Prioritization</span></li>
+                        
+                    </ul>
+                </div>
+                <div class="skill-block sb-medium" data-delay="200">
+                    <div class="sb-label">Tools & Platforms</div>
+                    <ul>
+                        <li><span>Jira</span></li>
+                        <li><span>Confluence</span></li>
+                        <li><span>Postman</span></li>
+                        <li><span>Git</span></li>
+                        <li><span>MS Office Suite</span></li>
+                    </ul>
+                </div>
+                <div class="skill-block sb-medium" data-delay="200">
+                    <div class="sb-label">Process & Delivery</div>
+                    <ul>
+                        <li><span>Scrum</span></li>
+                        <li><span>Confluence</span></li>
+                        <li> <span>Sprint Planning</span>
+                        </li>
+                        <li><span>Git</span></li>
+                        <li><span>MS Office Suite</span></li>
+                        <li><span>UAT Coordination</span></li>
+                        <li><span>Process Mapping</span></li>
+                        <li><span>Root Cause Analysis</span></li>
+                        <li> <span>QA Testing</span></li>
+                        <li><span>API Testing</span></li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="section exp-section" id="experience">
+        <div class="exp-inner">
+            <div class="section-eyebrow">03 — Experience</div>
+            <h2 class="section-heading">Where I've<br><em>worked</em></h2>
+
+            <div class="exp-list">
+
+                <div class="exp-item" data-index="01">
+                    <div class="exp-timeline">
+                        <div class="exp-dot"></div>
+                        <div class="exp-line"></div>
+                    </div>
+                    <div class="exp-body">
+                        <div class="exp-header">
+                            <div>
+                                <h3>Jr. Business Analyst</h3>
+                                <p class="exp-company">Kreate Technologies Pvt. Ltd.</p>
+                            </div>
+                            <span class="exp-date">Jan 2023 – Present</span>
+                        </div>
+                        <ul class="exp-points">
+                            <li>Led requirement workshops; created BRDs, FRDs, and SRS across AI, Energy, ERP, CRM, and
+                                E-commerce projects.</li>
+                            <li>Wrote user stories & acceptance criteria, ensuring clear stakeholder–tech alignment.
+                            </li>
+                            <li>Designed solution architectures, process flows, and user journeys for complex workflows.
+                            </li>
+                            <li>Defined functional specs for AI weather product (WeatherFx) with data pipelines & WRF
+                                integrations.</li>
+                            <li>Managed projects via Jira, Confluence & SharePoint.</li>
+                            <li>Collaborated with Dev, QA, DevOps & UI/UX teams for timely delivery.</li>
+                            <li>Led UAT cycles, client interactions & feedback loops.</li>
+                            <li>Performed gap analysis and drove continuous improvements.</li>
+                            <li>Participated in Agile ceremonies: sprint planning, reviews & retrospectives.</li>
+                            <li>Created functional/non-functional requirements, data mappings & process docs.</li>
+                            <li>Maintained RTM for end-to-end SDLC traceability.</li>
+                            <li>Supported demos, user training & change requests.</li>
+                            <li>Conducted internal walkthroughs; ensured testable, quality-aligned requirements.</li>
+
+                            <li><strong>SEPG / CMMI:</strong> Contributed to CMMI Level 5 (v3), ISO 20022 compliance,
+                                audits & process improvements.</li>
+                            <li>Supported RFPs, proposals, estimations, business cases & ROI analysis.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="exp-item" data-index="02">
+                    <div class="exp-timeline">
+                        <div class="exp-dot"></div>
+                        <div class="exp-line"></div>
+                    </div>
+                    <div class="exp-body">
+                        <div class="exp-header">
+                            <div>
+                                <h3>Business Analyst Intern</h3>
+                                <p class="exp-company">Nickelfox Technologies </p>
+                            </div>
+                            <span class="exp-date">Aug 2024 – Oct 2024</span>
+                        </div>
+                        <ul class="exp-points">
+                            <li>Supported client requirement analysis and prepared project scope and feature lists.
+                            </li>
+                            <li>Developed Work Breakdown Structures (WBS) and participated in proposal creation.</li>
+                            <li>Conducted gap analyses and supported solution architecture design in Agile sprints.</li>
+                        </ul>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="projects-section">
+
+        <div class="section-eyebrow">04 — Work</div>
+        <h2 class="section-heading">Things I've<br><em>shipped</em></h2>
+
+        <!-- Tabs -->
+        <div class="tabs" role="tablist">
+            <button class="tab active" role="tab" data-panel="proj" onclick="switchTab(this)">Projects</button>
+            <button class="tab" role="tab" data-panel="prod" onclick="switchTab(this)">Products</button>
+        </div>
+
+        <!-- Projects Panel -->
+        <div class="panel active" id="panel-proj" role="tabpanel">
+            <div class="proj-list">
+
+                <div class="proj-item">
+                    <div class="proj-left">
+                        <div class="proj-title">HPSLDC – Government Electricity Portal</div>
+                        <div class="proj-desc">Led on-site UAT and collaborated with state stakeholders for a government
+                            electricity portal, website, and mobile app across multiple feature releases.</div>
+                    </div>
+                    <div class="proj-arrow">↗</div>
+                </div>
+
+                <div class="proj-item">
+                    <div class="proj-left">
+                        <div class="proj-title">KONKAN (ERP) – Railway Coordination System</div>
+                        <div class="proj-desc">Created detailed solution documents and collaborated with backend teams
+                            for workflow optimization across a complex railway coordination ERP.</div>
+                    </div>
+                    <div class="proj-arrow">↗</div>
+                </div>
+
+                <div class="proj-item">
+                    <div class="proj-left">
+                        <div class="proj-title">AVIS Portal & Mobile App (Oman Government)</div>
+                        <div class="proj-desc">Worked on documentation and workflows for a government-associated portal
+                            and mobile app serving the Oman government.</div>
+                    </div>
+                    <div class="proj-arrow">↗</div>
+                </div>
+
+                <div class="proj-item">
+                    <div class="proj-left">
+                        <div class="proj-title">Areeti Studio Website</div>
+                        <div class="proj-desc">Developed an in-house e-commerce website on Shopify, showcasing and
+                            selling artwork to a global audience.</div>
+                    </div>
+                    <div class="proj-arrow">↗</div>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- Products Panel -->
+        <div class="panel" id="panel-prod" role="tabpanel">
+            <div class="mag-grid">
+
+                <div class="mag-card">
+                    <div class="mag-label">GenAI Product</div>
+                    <div class="mag-title">Parikarshan – Document Analyzer</div>
+                    <div class="mag-desc">A GenAI product for document-based conversational analytics. Enables
+                        stakeholders to query documents naturally and generate insight-rich reports in a fraction of the
+                        time.</div>
+                </div>
+                <div class="mag-card">
+                    <div class="mag-label">WeatherFx Product</div>
+                    <div class="mag-title">Hybrid AI Weather Forecasting</div>
+                    <div class="mag-desc">Defined requirements for a hybrid WRF + AI/ML forecasting engine and
+                            automated data pipelines to optimize renewable energy grid stability.</div>
+                </div>
+
+                <div class="mag-card">
+                    <div class="mag-label">SaaS Platform</div>
+                    <div class="mag-title">REDFx –  AI-Powered Energy SaaS Product</div>
+                    <div class="mag-desc">An AI-powered decision support platform for the renewable energy domain,
+                        providing real-time analytics, forecasting, and automated reporting workflows.</div>
+                </div>
+
+            </div>
+        </div>
+
+    </section>
+
+    <section class="section contact-section" id="contact">
+        <div class="contact-inner">
+            <div class="contact-left">
+                <div class="section-eyebrow">05 — Contact</div>
+                <h2 class="section-heading">Let's<br><em>connect</em></h2>
+                <p class="contact-body">
+                    If you're looking for someone who can handle data, documentation, and cross-team delivery — reach
+                    out. Always happy to have a conversation.
+                </p>
+                <div class="contact-links">
+                    <a href="mailto:roopamchilhaterc@gmail.com" class="contact-link email-link">
+                        <div class="cl-icon">
+                            <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+                                <rect x="1.5" y="4" width="15" height="11" rx="2" stroke="currentColor"
+                                    stroke-width="1.3" />
+                                <path d="M1.5 6.5l7.5 5 7.5-5" stroke="currentColor" stroke-width="1.3"
+                                    stroke-linecap="round" />
+                            </svg>
+                        </div>
+                        <div>
+                            <small>Email</small>
+                            <span>roopamchilhaterc@gmail.com </span>
+                        </div>
+                    </a>
+                    <a href="https://linkedin.com/in/roopam-chilhate" target="_blank" rel="noopener"
+                        class="contact-link">
+                        <div class="cl-icon">
+                            <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+                                <rect x="1.5" y="1.5" width="15" height="15" rx="3" stroke="currentColor"
+                                    stroke-width="1.3" />
+                                <path d="M5 7.5V13M5 5v.5M8.5 13V9.5c0-1.1.9-2 2-2s2 .9 2 2V13" stroke="currentColor"
+                                    stroke-width="1.3" stroke-linecap="round" />
+                            </svg>
+                        </div>
+                        <div>
+                            <small>LinkedIn</small>
+                            <span>linkedin.com/in/roopam-chilhate</span>
+                        </div>
+                    </a>
+                    <a href="https://wa.me/" target="_blank" rel="noopener" class="contact-link whatsapp">
+                        <div class="cl-icon">
+                            <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+                                <circle cx="9" cy="9" r="7.5" stroke="currentColor" stroke-width="1.3" />
+                                <path
+                                    d="M5.5 7.5c.3 2.8 2.7 5.2 5.5 5.5l1-1.5c-.8-.4-1.5-.8-2.2-.6L8.8 12c-.5-.2-2.4-2-2.5-2.5l1.1-1c.2-.6-.2-1.3-.6-2.1L5.5 7.5Z"
+                                    stroke="currentColor" stroke-width="1.2" stroke-linejoin="round" />
+                            </svg>
+                        </div>
+                        <div>
+                            <small>WhatsApp</small>
+                            <span>Message me directly</span>
+                        </div>
+                    </a>
+                </div>
+            </div>
+
+            <div class="contact-right">
+                <div class="contact-card">
+                    <div class="cc-top">
+                        <span class="cc-status"><span class="cc-dot"></span> Open to work</span>
+                    </div>
+                    <div class="cc-body">
+                        <p class="cc-name">Roopam Chilhate</p>
+                        <p class="cc-role">Business Analyst</p>
+                        <p class="cc-company">Kreate Technologies</p>
+                        <div class="cc-divider"></div>
+                        <div class="cc-tags">
+                            <span>Data Analysis</span>
+                            <span>Power BI</span>
+                            <span>Figma</span>
+                            <span>Agile & Scrum Framework</span>
+                        </div>
+                    </div>
+                    <div class="cc-footer">
+                        <span>Delhi, India</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-inner">
+            <span class="footer-logo">RC</span>
+            <p class="footer-line">Focused on building clean and reliable solutions.</p>
+            <p class="footer-copy">© 2026 Roopam Chilhate</p>
+        </div>
+    </footer>
+
+    <script src="./assets/js/script.js"></script>
+</body>
+
+</html>
